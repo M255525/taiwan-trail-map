@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣自然步道地圖・操作手冊</title>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#23392d;--ink2:#4b5d50;--paper:#fbf8ef;--bg:#efe9d8;--line:#d8d0b8;--wood:#2f4b3a;--forest:#b8532c}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#f3e9d8;--ink2:#d7c7ad;--paper:#2a2219;--bg:#1c160f;--line:#5a4834}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#f3e9d8;--ink2:#d7c7ad;--paper:#2a2219;--bg:#1c160f;--line:#5a4834}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'LXGW WenKai TC','Noto Sans TC',sans-serif;line-height:1.8}
+main{max-width:900px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:30px;margin:0 0 4px;font-weight:900;color:var(--wood)}
+h2{font-size:21px;margin:28px 0 8px;border-left:6px solid var(--forest);padding-left:10px;font-weight:900}
+section{background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:6px 18px 14px;margin-top:14px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+td.sc{text-align:center;color:#fff;font-weight:700;border:1px solid var(--paper)}
+.k{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;border:1px solid rgba(0,0,0,.2)}
+a{color:#2a6f8f;word-break:break-all}
+p,li{color:var(--ink2)}
+</style>
+</head>
+<body>
+<main>
+<h1>台灣自然步道地圖・操作手冊</h1>
+<p><a href="index.html">← 回到 3D 步道地圖</a></p>
+
+<section>
+<h2>這是什麼</h2>
+<p>一張 3D 台灣自然步道地圖，回答「這個月去哪條步道最好走」：選一個月份，每條步道會依海拔與各地月平均氣溫估算白天氣溫與山頂清晨氣溫，再扣掉東北季風、梅雨、颱風、午後雷陣雨、高山降雪等季節因素，遇到花季、楓紅、芒花、猛禽過境等當季亮點再加一點，算出 1～5 的健行指數，並建議要帶的裝備。每條步道在地圖上是一座小山丘：紅白點線是示意的步道，登山客沿路走，當月有亮點時會出現楓紅、芒花、杜鵑、雪、盤旋的鷹、紫斑蝶或雲海。收錄 15 條步道，以林業及自然保育署、國家公園、風景區管理處等公開資料查得到的步道為主。</p>
+</section>
+
+<section>
+<h2>基本操作</h2>
+<ol>
+<li><b>選月份</b>：點下方的月份長條，長條高度＝那個月健行指數 4 以上（適合／正好走）的步道數。按 ▶ 自動播放一整年，「本月」跳回這個月；鍵盤 ← → 換月份，數字鍵 0～4 切換難度篩選。</li>
+<li><b>看地圖</b>：陸地是水彩風，依海拔一層層暈開。「🌡 體感圖層」打開時，陸地顏色是估算的白天氣溫：藍紫色很冷、綠色最舒服、黃到紅色炎熱。步道吊牌前的小圓點是當月健行指數的顏色，右邊是難度。</li>
+<li><b>難度篩選</b>：右側上方「全部／輕鬆／適中／健腳／挑戰」，選了之後清單只列該難度，地圖上其他步道會變淡隱藏。難度是本工具自訂，方便挑選，不是官方分級。</li>
+<li><b>步道清單</b>：右側（手機在下方，按「展開清單」）依當月指數排序。點步道會飛過去，顯示長度與所需時間、白天與山頂清晨的估計氣溫、示意的高度剖面、當月天氣提醒、全年 12 個月的指數色條（有亮點的月份顯示圖示，點色條可以換月份）、當月亮點、建議裝備、注意事項與管理單位、申請規定、門票。有開放狀態提醒的步道會在最上方以紅框標示。</li>
+<li><b>⚙ 常用設定</b>（收合式）：開啟時的月份、難度篩選、體感圖層、步道吊牌、動畫、自動播放速度、介面配色；底部「關於本工具」集中操作手冊、使用警語、創作者資訊、加入主畫面與訪客數。</li>
+</ol>
+</section>
+
+<section>
+<h2>健行指數怎麼算</h2>
+<ul>
+<li><b>氣溫</b>：先用 8 個參考站（台北、宜蘭、台中、高雄、花蓮、台東、澎湖、金門）的月平均氣溫概略值，依距離加權推出步道所在位置的海平面月均溫，再依海拔每 100 公尺降 0.55°C。「白天」用步道最低與最高海拔的中間值，月均溫加 4°C（最高點 800 公尺以上加 4.5°C）；「山頂清晨」用最高海拔，月均溫減同樣的數字。</li>
+<li><b>白天體感分數</b>：白天 12～25°C 最舒服（5 分）；25～28°C 4 分；8～12°C 或 28～31°C 3 分；3～8°C 或 31°C 以上 2 分；3°C 以下 1 分。</li>
+<li><b>天氣扣分</b>：東北季風（北部、宜蘭扣 2，花東扣 1；中間海拔 2,500 公尺以上的高山步道不扣）、離島季風強風扣 2、梅雨扣 1、颱風季扣 1、午後雷陣雨扣 0.5（最高點 1,500 公尺以上扣 1）、3,000 公尺以上 12～2 月可能降雪結冰扣 1。</li>
+<li><b>亮點加分</b>：當月有花季、楓紅、芒花、猛禽過境等季節亮點加 0.5。最後四捨五入成 1～5。</li>
+<li>這是一般氣候特徵的估算，不是預報；同一個月也可能遇到寒流、熱浪或颱風，出發前請查最新的山區天氣。</li>
+</ul>
+<table>
+<tr><th>指數</th><th>意思</th></tr>
+<tr><td><span class="k" style="background:#2f7a55"></span> 5　正好走</td><td>氣溫舒服、天氣穩定，還可能遇上當季亮點。</td></tr>
+<tr><td><span class="k" style="background:#6aa04a"></span> 4　適合</td><td>大部分人都能舒服地走。</td></tr>
+<tr><td><span class="k" style="background:#c9a23a"></span> 3　普通</td><td>條件普通，看當週天氣再決定。</td></tr>
+<tr><td><span class="k" style="background:#d0773a"></span> 2　要注意</td><td>可以走，但要針對寒冷、炎熱或天氣做好準備，早出早歸。</td></tr>
+<tr><td><span class="k" style="background:#7d6b93"></span> 1　不建議</td><td>太冷、太熱或天氣差，除非經驗與裝備都足夠，否則換個月份。</td></tr>
+</table>
+</section>
+
+<section>
+<h2>全年健行指數總表</h2>
+<p>格子裡的數字是估算的白天氣溫（°C），顏色是健行指數。</p>
+<div class="tw"><table>
+<tr><th>步道</th><th>1月</th><th>2月</th><th>3月</th><th>4月</th><th>5月</th><th>6月</th><th>7月</th><th>8月</th><th>9月</th><th>10月</th><th>11月</th><th>12月</th></tr>
+<tr><td>七星山主峰步道</td><td class="sc" style="background:#c9a23a" title="普通">15</td><td class="sc" style="background:#c9a23a" title="普通">16</td><td class="sc" style="background:#6aa04a" title="適合">18</td><td class="sc" style="background:#2f7a55" title="正好走">21</td><td class="sc" style="background:#6aa04a" title="適合">24</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#d0773a" title="要注意">29</td><td class="sc" style="background:#d0773a" title="要注意">28</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#6aa04a" title="適合">24</td><td class="sc" style="background:#6aa04a" title="適合">21</td><td class="sc" style="background:#6aa04a" title="適合">17</td></tr>
+<tr><td>草嶺古道</td><td class="sc" style="background:#c9a23a" title="普通">19</td><td class="sc" style="background:#c9a23a" title="普通">20</td><td class="sc" style="background:#c9a23a" title="普通">21</td><td class="sc" style="background:#2f7a55" title="正好走">24</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#d0773a" title="要注意">30</td><td class="sc" style="background:#7d6b93" title="不建議">32</td><td class="sc" style="background:#7d6b93" title="不建議">32</td><td class="sc" style="background:#d0773a" title="要注意">30</td><td class="sc" style="background:#d0773a" title="要注意">27</td><td class="sc" style="background:#6aa04a" title="適合">24</td><td class="sc" style="background:#6aa04a" title="適合">21</td></tr>
+<tr><td>聖母登山步道（抹茶山）</td><td class="sc" style="background:#c9a23a" title="普通">17</td><td class="sc" style="background:#c9a23a" title="普通">18</td><td class="sc" style="background:#c9a23a" title="普通">19</td><td class="sc" style="background:#2f7a55" title="正好走">22</td><td class="sc" style="background:#6aa04a" title="適合">25</td><td class="sc" style="background:#6aa04a" title="適合">28</td><td class="sc" style="background:#d0773a" title="要注意">29</td><td class="sc" style="background:#d0773a" title="要注意">29</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#6aa04a" title="適合">24</td><td class="sc" style="background:#6aa04a" title="適合">22</td><td class="sc" style="background:#6aa04a" title="適合">18</td></tr>
+<tr><td>拉拉山神木群步道</td><td class="sc" style="background:#7d6b93" title="不建議">12</td><td class="sc" style="background:#c9a23a" title="普通">12</td><td class="sc" style="background:#c9a23a" title="普通">14</td><td class="sc" style="background:#2f7a55" title="正好走">17</td><td class="sc" style="background:#2f7a55" title="正好走">20</td><td class="sc" style="background:#2f7a55" title="正好走">23</td><td class="sc" style="background:#6aa04a" title="適合">25</td><td class="sc" style="background:#6aa04a" title="適合">24</td><td class="sc" style="background:#2f7a55" title="正好走">22</td><td class="sc" style="background:#c9a23a" title="普通">20</td><td class="sc" style="background:#c9a23a" title="普通">17</td><td class="sc" style="background:#c9a23a" title="普通">13</td></tr>
+<tr><td>見晴懷古步道</td><td class="sc" style="background:#7d6b93" title="不建議">10</td><td class="sc" style="background:#7d6b93" title="不建議">11</td><td class="sc" style="background:#c9a23a" title="普通">12</td><td class="sc" style="background:#2f7a55" title="正好走">15</td><td class="sc" style="background:#2f7a55" title="正好走">18</td><td class="sc" style="background:#2f7a55" title="正好走">21</td><td class="sc" style="background:#6aa04a" title="適合">23</td><td class="sc" style="background:#6aa04a" title="適合">22</td><td class="sc" style="background:#6aa04a" title="適合">20</td><td class="sc" style="background:#6aa04a" title="適合">18</td><td class="sc" style="background:#6aa04a" title="適合">15</td><td class="sc" style="background:#7d6b93" title="不建議">12</td></tr>
+<tr><td>合歡山石門山步道</td><td class="sc" style="background:#d0773a" title="要注意">5</td><td class="sc" style="background:#d0773a" title="要注意">5</td><td class="sc" style="background:#d0773a" title="要注意">7</td><td class="sc" style="background:#6aa04a" title="適合">10</td><td class="sc" style="background:#2f7a55" title="正好走">12</td><td class="sc" style="background:#6aa04a" title="適合">14</td><td class="sc" style="background:#c9a23a" title="普通">16</td><td class="sc" style="background:#c9a23a" title="普通">16</td><td class="sc" style="background:#6aa04a" title="適合">14</td><td class="sc" style="background:#2f7a55" title="正好走">12</td><td class="sc" style="background:#6aa04a" title="適合">9</td><td class="sc" style="background:#7d6b93" title="不建議">6</td></tr>
+<tr><td>小雪山天池步道</td><td class="sc" style="background:#d0773a" title="要注意">7</td><td class="sc" style="background:#d0773a" title="要注意">8</td><td class="sc" style="background:#c9a23a" title="普通">10</td><td class="sc" style="background:#2f7a55" title="正好走">13</td><td class="sc" style="background:#6aa04a" title="適合">16</td><td class="sc" style="background:#c9a23a" title="普通">18</td><td class="sc" style="background:#c9a23a" title="普通">19</td><td class="sc" style="background:#c9a23a" title="普通">19</td><td class="sc" style="background:#6aa04a" title="適合">18</td><td class="sc" style="background:#2f7a55" title="正好走">16</td><td class="sc" style="background:#2f7a55" title="正好走">12</td><td class="sc" style="background:#6aa04a" title="適合">8</td></tr>
+<tr><td>奧萬大國家森林遊樂區步道群</td><td class="sc" style="background:#2f7a55" title="正好走">15</td><td class="sc" style="background:#2f7a55" title="正好走">16</td><td class="sc" style="background:#2f7a55" title="正好走">18</td><td class="sc" style="background:#2f7a55" title="正好走">21</td><td class="sc" style="background:#6aa04a" title="適合">23</td><td class="sc" style="background:#c9a23a" title="普通">25</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#c9a23a" title="普通">26</td><td class="sc" style="background:#c9a23a" title="普通">25</td><td class="sc" style="background:#2f7a55" title="正好走">23</td><td class="sc" style="background:#2f7a55" title="正好走">20</td><td class="sc" style="background:#2f7a55" title="正好走">17</td></tr>
+<tr><td>溪頭大學池步道</td><td class="sc" style="background:#2f7a55" title="正好走">15</td><td class="sc" style="background:#2f7a55" title="正好走">16</td><td class="sc" style="background:#2f7a55" title="正好走">18</td><td class="sc" style="background:#2f7a55" title="正好走">22</td><td class="sc" style="background:#2f7a55" title="正好走">24</td><td class="sc" style="background:#c9a23a" title="普通">26</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#c9a23a" title="普通">26</td><td class="sc" style="background:#2f7a55" title="正好走">24</td><td class="sc" style="background:#2f7a55" title="正好走">21</td><td class="sc" style="background:#2f7a55" title="正好走">17</td></tr>
+<tr><td>祝山觀日步道（小笠原山）</td><td class="sc" style="background:#c9a23a" title="普通">9</td><td class="sc" style="background:#c9a23a" title="普通">10</td><td class="sc" style="background:#6aa04a" title="適合">12</td><td class="sc" style="background:#2f7a55" title="正好走">15</td><td class="sc" style="background:#6aa04a" title="適合">17</td><td class="sc" style="background:#c9a23a" title="普通">19</td><td class="sc" style="background:#c9a23a" title="普通">20</td><td class="sc" style="background:#c9a23a" title="普通">20</td><td class="sc" style="background:#6aa04a" title="適合">19</td><td class="sc" style="background:#2f7a55" title="正好走">17</td><td class="sc" style="background:#2f7a55" title="正好走">14</td><td class="sc" style="background:#6aa04a" title="適合">10</td></tr>
+<tr><td>社頂自然公園步道</td><td class="sc" style="background:#2f7a55" title="正好走">22</td><td class="sc" style="background:#2f7a55" title="正好走">23</td><td class="sc" style="background:#2f7a55" title="正好走">25</td><td class="sc" style="background:#6aa04a" title="適合">27</td><td class="sc" style="background:#d0773a" title="要注意">30</td><td class="sc" style="background:#d0773a" title="要注意">31</td><td class="sc" style="background:#7d6b93" title="不建議">32</td><td class="sc" style="background:#7d6b93" title="不建議">31</td><td class="sc" style="background:#c9a23a" title="普通">31</td><td class="sc" style="background:#6aa04a" title="適合">29</td><td class="sc" style="background:#2f7a55" title="正好走">27</td><td class="sc" style="background:#2f7a55" title="正好走">23</td></tr>
+<tr><td>雙流瀑布步道</td><td class="sc" style="background:#2f7a55" title="正好走">22</td><td class="sc" style="background:#2f7a55" title="正好走">23</td><td class="sc" style="background:#2f7a55" title="正好走">25</td><td class="sc" style="background:#6aa04a" title="適合">28</td><td class="sc" style="background:#d0773a" title="要注意">30</td><td class="sc" style="background:#7d6b93" title="不建議">31</td><td class="sc" style="background:#7d6b93" title="不建議">32</td><td class="sc" style="background:#7d6b93" title="不建議">32</td><td class="sc" style="background:#c9a23a" title="普通">31</td><td class="sc" style="background:#c9a23a" title="普通">29</td><td class="sc" style="background:#2f7a55" title="正好走">27</td><td class="sc" style="background:#2f7a55" title="正好走">23</td></tr>
+<tr><td>鯉魚山步道群</td><td class="sc" style="background:#2f7a55" title="正好走">20</td><td class="sc" style="background:#2f7a55" title="正好走">20</td><td class="sc" style="background:#2f7a55" title="正好走">22</td><td class="sc" style="background:#2f7a55" title="正好走">25</td><td class="sc" style="background:#6aa04a" title="適合">27</td><td class="sc" style="background:#d0773a" title="要注意">29</td><td class="sc" style="background:#d0773a" title="要注意">30</td><td class="sc" style="background:#d0773a" title="要注意">30</td><td class="sc" style="background:#d0773a" title="要注意">29</td><td class="sc" style="background:#d0773a" title="要注意">27</td><td class="sc" style="background:#6aa04a" title="適合">24</td><td class="sc" style="background:#2f7a55" title="正好走">21</td></tr>
+<tr><td>嘉明湖國家步道</td><td class="sc" style="background:#d0773a" title="要注意">7</td><td class="sc" style="background:#d0773a" title="要注意">8</td><td class="sc" style="background:#c9a23a" title="普通">10</td><td class="sc" style="background:#2f7a55" title="正好走">12</td><td class="sc" style="background:#6aa04a" title="適合">14</td><td class="sc" style="background:#6aa04a" title="適合">16</td><td class="sc" style="background:#6aa04a" title="適合">17</td><td class="sc" style="background:#6aa04a" title="適合">17</td><td class="sc" style="background:#6aa04a" title="適合">16</td><td class="sc" style="background:#2f7a55" title="正好走">14</td><td class="sc" style="background:#6aa04a" title="適合">11</td><td class="sc" style="background:#c9a23a" title="普通">8</td></tr>
+<tr><td>太武山步道</td><td class="sc" style="background:#c9a23a" title="普通">17</td><td class="sc" style="background:#c9a23a" title="普通">17</td><td class="sc" style="background:#6aa04a" title="適合">19</td><td class="sc" style="background:#2f7a55" title="正好走">24</td><td class="sc" style="background:#6aa04a" title="適合">27</td><td class="sc" style="background:#d0773a" title="要注意">30</td><td class="sc" style="background:#7d6b93" title="不建議">32</td><td class="sc" style="background:#7d6b93" title="不建議">32</td><td class="sc" style="background:#d0773a" title="要注意">31</td><td class="sc" style="background:#c9a23a" title="普通">27</td><td class="sc" style="background:#6aa04a" title="適合">23</td><td class="sc" style="background:#c9a23a" title="普通">19</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>收錄步道</h2>
+<ul><li>北部・宜蘭：七星山主峰步道（台北市北投區（小油坑登山口），1.6 公里，海拔約 805～1,120 公尺，適中）、草嶺古道（新北市貢寮區（遠望坑）～宜蘭縣頭城鎮（大里），8.5 公里，海拔約 20～330 公尺，適中）、聖母登山步道（抹茶山）（宜蘭縣礁溪鄉（五峰旗風景區上方），1.6 公里，海拔約 400～950 公尺，健腳）、拉拉山神木群步道（桃園市復興區（拉拉山國家森林遊樂區），3.7 公里，海拔約 1,550～1,650 公尺，輕鬆）、見晴懷古步道（宜蘭縣大同鄉（太平山國家森林遊樂區），0.9 公里，海拔約 1,890～2,000 公尺，輕鬆）</li><li>中部・阿里山：合歡山石門山步道（南投縣仁愛鄉（台14甲線），0.8 公里，海拔約 3,050～3,237 公尺，輕鬆）、小雪山天池步道（台中市和平區（大雪山國家森林遊樂區），0.4 公里，海拔約 2,590～2,610 公尺，輕鬆）、奧萬大國家森林遊樂區步道群（南投縣仁愛鄉，4.7 公里，海拔約 1,100～1,300 公尺，適中）、溪頭大學池步道（南投縣鹿谷鄉（溪頭自然教育園區），4.3 公里，海拔約 1,075～1,155 公尺，輕鬆）、祝山觀日步道（小笠原山）（嘉義縣阿里山鄉（阿里山國家森林遊樂區），2.6 公里，海拔約 2,270～2,488 公尺，適中）</li><li>南部：社頂自然公園步道（屏東縣恆春鎮（墾丁國家公園），4.1 公里，海拔約 200～300 公尺，輕鬆）、雙流瀑布步道（屏東縣獅子鄉（雙流國家森林遊樂區），3.2 公里，海拔約 180～262 公尺，輕鬆）</li><li>花東：鯉魚山步道群（花蓮縣壽豐鄉（鯉魚潭旁），10 公里，海拔約 140～601 公尺，適中）、嘉明湖國家步道（台東縣海端鄉（向陽國家森林遊樂區），13 公里，海拔約 2,327～3,603 公尺，挑戰）</li><li>離島：太武山步道（金門縣金湖鎮，2 公里，海拔約 37～253 公尺，輕鬆）</li></ul>
+<p>步道常因颱風、地震、坍方或整修暫停或局部開放（例如太平山見晴懷古步道目前只開放到 750 公尺、聖母登山步道曾因聯外道路修繕暫停開放），長度、開放時間、門票與申請規定也會調整，一律以管理單位公告為準。台東知本森林遊樂區榕蔭步道因風災暫停開放，這次沒有收錄。</p>
+</section>
+
+<section>
+<h2>健行須知（重點）</h2>
+<ul>
+<li>無痕山林：垃圾全部帶下山，走在步道上，不採摘、不餵食。</li>
+<li>出發前看管理單位的開放公告與山區天氣預報，把路線和回程時間告訴家人。</li>
+<li>帶足飲水、雨衣、保暖外套與頭燈；起霧、下雨、天色變暗就提早折返。</li>
+<li>高山步道注意高山症與失溫，多日行程依規定申請。</li>
+</ul>
+<p>完整內容、難度說明、天氣標記與「健行小辭典」請按地圖上的「🥾 健行須知」。</p>
+</section>
+
+<section>
+<h2>注意事項</h2>
+<ul>
+<li>氣溫、體感圖層與健行指數都是依月平均氣溫概略值估算的一般參考，不是天氣預報；高海拔地區實際溫差可能更大。</li>
+<li>步道長度、海拔取自公開資料的約略值，各來源常有出入（起訖點算法不同）；地圖上的步道路線、高度剖面、海岸線、山的高度與步道位置都經過簡化與誇大，距離很近的步道會分開排列，不可用於導航或登山。</li>
+<li>本工具為個人製作的教學工具，與各步道管理單位、國家公園、森林遊樂區及縣市政府無關，也不代表推薦或背書。</li>
+<li>3D 地圖需要網路下載繪圖元件。你看的月份、步道、難度篩選與常用設定只記在這台裝置的瀏覽器，不會上傳。</li>
+<li>本工具的文字說明、介面與 3D 模型僅供教學、課程及個人使用，禁止未經授權公開發布、販售或商業化使用。</li>
+</ul>
+</section>
+
+<section id="sources">
+<h2>資料來源</h2>
+<ul>
+<li>步道資訊（2026-11 整理）：林業及自然保育署台灣山林悠遊網（<a href="https://recreation.forest.gov.tw/Trail/RT?tr_id=009" target="_blank" rel="noopener">聖母登山步道</a>、<a href="https://recreation.forest.gov.tw/Trail/RT?tr_id=019" target="_blank" rel="noopener">見晴懷古步道</a>、<a href="https://recreation.forest.gov.tw/Trail/RT?tr_id=156" target="_blank" rel="noopener">鯉魚山步道群</a>、<a href="https://recreation.forest.gov.tw/Trail/RT?tr_id=139" target="_blank" rel="noopener">嘉明湖國家步道</a>、<a href="https://recreation.forest.gov.tw/Forest/RA?typ_id=0300003" target="_blank" rel="noopener">大雪山國家森林遊樂區</a>）、<a href="https://www.forest.gov.tw/0000345" target="_blank" rel="noopener">林業及自然保育署：嘉明湖國家步道</a>、<a href="https://hualien.forest.gov.tw/0000797" target="_blank" rel="noopener">花蓮分署：鯉魚山步道群</a>、<a href="https://yilan.forest.gov.tw/0000126" target="_blank" rel="noopener">宜蘭分署：見晴懷古步道</a>、<a href="https://events.necoast-nsa.gov.tw/flower26/" target="_blank" rel="noopener">東北角管理處：2026 草嶺古道芒花季</a>、<a href="https://www.ktnp.gov.tw/News_Content2.aspx?n=5C28A0E32DF925F9&amp;sms=C88B5251F308CE96&amp;s=457C6666A19DD0E6" target="_blank" rel="noopener">墾丁國家公園：社頂自然公園</a>、<a href="https://www.moa.gov.tw/ws.php?id=2445697" target="_blank" rel="noopener">農業部：奧萬大步道群</a>、<a href="https://tcmb.culture.tw/zh-tw/detail?id=618722&amp;indexCode=Culture_Place" target="_blank" rel="noopener">國家文化記憶庫：石門山步道</a>、<a href="https://hiking.chiayi.travel/trailinfo/39940b67-33e4-11f1-bca2-0e78cb51061d" target="_blank" rel="noopener">嘉義縣：祝山觀日步道</a>、<a href="https://tour.taitung.gov.tw/zh-tw/attraction/details/283" target="_blank" rel="noopener">台東觀光旅遊網：知本國家森林遊樂區</a>，以及健行筆記等公開步道資料與報導。</li>
+<li>氣溫：參考中央氣象署各測站月平均氣溫，簡化為概略值；季風、梅雨、颱風、午後雷陣雨月份為一般氣候特徵。</li>
+<li>台灣與離島輪廓、山脈地形：沿用作者「台灣賞鳥地圖」的手描簡化圖，山高有誇大。</li>
+<li>步道與須知的文字說明皆為自行撰寫。</li>
+</ul>
+</section>
+
+<section id="creator">
+<h2>創作者</h2>
+<div class="mk-creator">
+<style>.mk-creator{line-height:1.75}.mk-creator h3{margin:14px 0 6px;font-size:1.05em}.mk-creator table{width:100%;border-collapse:collapse;font-size:.95em}.mk-creator td,.mk-creator th{text-align:left;padding:5px 6px;border-bottom:1px solid rgba(128,128,128,.3);vertical-align:top}.mk-creator th{white-space:nowrap}.mk-creator ul{margin:4px 0;padding-left:1.4em}.mk-creator .mk-tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}.mk-creator .mk-tags span{border:1px solid rgba(128,128,128,.45);border-radius:999px;padding:1px 10px;font-size:.9em}</style>
+<p><b>Mark Tsai（蔡豐全）</b>為深耕創業輔導與數位轉型領域的顧問與講師，長期擔任勞動力發展署創業顧問與多項政府計畫的顧問、業師與評審委員，協助中小企業導入數據分析與 AI 工具、申請政府補助計畫，並具備跨境電商實務與講師培訓的豐富經驗。本工具是其推廣 AI 工具運用於教學與課程情境的作品之一。</p>
+<p>聯絡信箱：<a href="mailto:tsaimark@gmail.com">tsaimark@gmail.com</a></p>
+<h3>專長</h3>
+<div class="mk-tags"><span>銷售數據分析</span><span>AI 工具運用</span><span>政府補助計畫申請</span><span>創業</span><span>跨境電商</span></div>
+<h3>證照</h3>
+<table>
+<thead><tr><th>年度</th><th>證照</th></tr></thead>
+<tbody>
+<tr><td>2013</td><td>青創總會 創業輔導顧問師班</td></tr>
+<tr><td>2014</td><td>青創總會 網路行銷講師培訓班</td></tr>
+<tr><td>2016</td><td>阿里巴巴 P4P 認證講師</td></tr>
+<tr><td>2017</td><td>iCap 訓練規劃與評量職能基準課程</td></tr>
+<tr><td>2023</td><td>iCap 職能導向課程申請認證實作班</td></tr>
+<tr><td>2025</td><td>iPAS AI 應用規劃師－初級</td></tr>
+<tr><td>2025</td><td>新北市社會局 社區數位陪伴員</td></tr>
+</tbody>
+</table>
+<h3>經歷</h3>
+<ul>
+<li>勞動力發展署桃竹苗分署 創業顧問（2017－迄今）</li>
+<li>勞動力發展署（北北基）小型企業人力提升計畫 顧問（2019－迄今）</li>
+<li>勞動力發展署（桃竹苗）小型企業人力提升計畫 顧問（2019－迄今）</li>
+<li>農業部農業科技司「科技農企業雙軸轉型躍升發展」科技計畫 業師（2025－2026）</li>
+<li>勞動力發展署 企業人力資源提升計畫 審查委員（2024）</li>
+<li>勞動力發展署 職前訓練評鑑計畫 委員（2022）</li>
+<li>勞動部桃竹苗分署 桃竹苗區域運籌人力資源整合服務計畫 顧問（2022－2023）</li>
+<li>經濟部中小企業處 SBIR 海選專案 評審委員（2019－2024）</li>
+<li>勞動力發展署 數位學習課程清單審查會議 審查委員（2024－2025）</li>
+<li>輔仁大學創新跨領域學院 課務委員（2024－2025）</li>
+<li>台北市進出口商業同業公會 跨境電商生態村 顧問</li>
+<li>台灣網商協會 顧問</li>
+<li>中華職能開發策進會 顧問（2018－2020）</li>
+<li>新北市汽車美容人員職業工會 顧問（2023－迄今）</li>
+<li>中華網路行銷講師協會 顧問（2022－迄今）</li>
+<li>新北市社企電商基地 輔導顧問（2018－2020）</li>
+<li>阿里巴巴國際站平台 認證講師（2016）</li>
+<li>巨匠電腦 跨境電子商務班 講師（2016－2017）</li>
+</ul>
+</div>
+</section>
+</main>
+</body>
+</html>

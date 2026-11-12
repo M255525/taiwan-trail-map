@@ -1,0 +1,31 @@
+{
+  "name": "台灣自然步道地圖",
+  "short_name": "步道地圖",
+  "description": "3D 台灣自然步道地圖：選月份看哪條步道最好走，15 條步道的健行指數、氣溫、季節亮點、難度與裝備建議。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efe9d8",
+  "theme_color": "#2f4b3a",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
